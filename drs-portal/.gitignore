@@ -6,3 +6,7 @@ node_modules
 next-env.d.ts
 .vercel
 public/pdf.worker.min.mjs
+
+# root .gitignore ignores dotfiles and *.sql — keep these
+!.env.example
+!supabase/migrations/*.sql
