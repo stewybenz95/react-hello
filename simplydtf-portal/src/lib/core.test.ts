@@ -154,7 +154,7 @@ function payload(mode: "builder" | "we_gang"): OrderEmail {
     order: {
       gang_mode: mode,
       sheet: mode === "builder" ? { id: "22x24", width_in: 22, length_in: 24 } : null,
-      material: { id: "dtf_standard", label: "DTF Transfer — Standard" },
+      material: { id: "dtf_standard", label: "DTF Transfer" },
       quantity: 2,
       special_instructions: "Hot peel",
       we_gang_confirmed: mode === "we_gang",

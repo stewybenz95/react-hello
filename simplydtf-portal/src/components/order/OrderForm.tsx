@@ -288,8 +288,12 @@ export function OrderForm(props: {
         <div className="grid gap-4 sm:grid-cols-2">
           <div className="sm:col-span-2">
             <span className="label">Material</span>
-            <div className="grid gap-2 sm:grid-cols-2">
-              {MATERIALS.map((m) => (
+            {MATERIALS.length === 1 ? (
+              <p className="rounded-md border border-zinc-200 bg-zinc-50 px-3 py-2 text-sm">
+                <b>{MATERIALS[0].label}</b> <span className="text-zinc-500">· {MATERIALS[0].description}</span>
+              </p>
+            ) : (
+            <div className="grid gap-2 sm:grid-cols-2">              {MATERIALS.map((m) => (
                 <label
                   key={m.id}
                   className={`flex cursor-pointer gap-2 rounded-md border p-3 text-sm ${draft.material === m.id ? "border-brand bg-rose-50" : "border-zinc-200 bg-white"}`}
@@ -302,6 +306,7 @@ export function OrderForm(props: {
                 </label>
               ))}
             </div>
+            )}
           </div>
           <div>
             <label className="label" htmlFor="qty">

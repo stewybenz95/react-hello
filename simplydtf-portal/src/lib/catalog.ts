@@ -34,11 +34,9 @@ export const SHEET_SIZES: SheetSize[] = [
 
 export type Material = { id: string; label: string; multiplier: number; description: string };
 
+/** Only one product today. Add entries here to bring back a material picker on the order form. */
 export const MATERIALS: Material[] = [
-  { id: "dtf_standard", label: "DTF Transfer — Standard", multiplier: 1, description: "Cotton, poly, blends. Hot or cold peel." },
-  { id: "dtf_glitter", label: "DTF Transfer — Glitter", multiplier: 1.35, description: "Glitter finish layer." },
-  { id: "dtf_glow", label: "DTF Transfer — Glow in the Dark", multiplier: 1.5, description: "Glow powder finish." },
-  { id: "uv_dtf", label: "UV DTF Sticker Film", multiplier: 1.25, description: "Hard surfaces: tumblers, glass, metal." },
+  { id: "dtf_standard", label: "DTF Transfer", multiplier: 1, description: "Cotton, poly, blends. Hot or cold peel." },
 ];
 
 export const MAX_FILE_BYTES = 50 * 1024 * 1024; // 50 MB — matches the storage bucket limit

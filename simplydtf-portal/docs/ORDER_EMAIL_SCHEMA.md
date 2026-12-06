@@ -86,7 +86,7 @@ Cross-field rules (enforced by the schema):
   "order": {
     "gang_mode": "builder",
     "sheet": { "id": "22x24", "width_in": 22, "length_in": 24 },
-    "material": { "id": "dtf_standard", "label": "DTF Transfer — Standard" },
+    "material": { "id": "dtf_standard", "label": "DTF Transfer" },
     "quantity": 2,
     "special_instructions": "Hot peel please",
     "we_gang_confirmed": false,
@@ -100,7 +100,7 @@ Cross-field rules (enforced by the schema):
     { "id": "a2", "file_id": "11111111-1111-4111-8111-111111111111", "x_in": 4.5, "y_in": 1.25, "width_in": 3, "height_in": 4, "rotation": 90 }
   ] },
   "items": null,
-  "estimate": { "currency": "USD", "lines": [{ "description": "22\" × 24\" (2 ft) gang sheet — DTF Transfer — Standard", "quantity": 2, "unitCents": 1500, "totalCents": 3000 }], "subtotalCents": 3000 },
+  "estimate": { "currency": "USD", "lines": [{ "description": "22\" × 24\" (2 ft) gang sheet — DTF Transfer", "quantity": 2, "unitCents": 1500, "totalCents": 3000 }], "subtotalCents": 3000 },
   "links": { "admin_order_url": "https://orders.yourdomain.com/admin/orders/33333333-3333-4333-8333-333333333333" }
 }
 ```
