@@ -65,9 +65,14 @@ export async function checkFileLocally(file: File): Promise<LocalCheck> {
 
 type PdfJs = typeof import("pdfjs-dist");
 let pdfjsPromise: Promise<PdfJs> | null = null;
-function loadPdfJs() {
+let workerSrc = "/pdf.worker.min.mjs";
+/** Override where the pdf.js worker is served from (the demo build uses a relative path). */
+export function setPdfWorkerSrc(src: string) {
+  workerSrc = src;
+}
+export function loadPdfJs() {
   pdfjsPromise ??= import("pdfjs-dist").then((m) => {
-    m.GlobalWorkerOptions.workerSrc = "/pdf.worker.min.mjs";
+    m.GlobalWorkerOptions.workerSrc = workerSrc;
     return m;
   });
   return pdfjsPromise;

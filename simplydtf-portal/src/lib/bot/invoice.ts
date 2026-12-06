@@ -1,5 +1,5 @@
 import { formatCents, type Estimate } from "../catalog";
-import { esc, layoutHtml, type Mail } from "../email/send";
+import { esc, layoutHtml, type Mail } from "../email/html";
 import type { OrderEmail } from "../order-schema";
 
 export function renderInvoiceEmail(o: OrderEmail, inv: Estimate, paymentInstructions: string, siteUrl: string): Mail {

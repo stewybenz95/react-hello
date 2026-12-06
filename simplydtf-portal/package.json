@@ -9,7 +9,8 @@
     "lint": "tsc --noEmit",
     "test": "vitest run",
     "postinstall": "node -e \"require('fs').copyFileSync(require.resolve('pdfjs-dist/build/pdf.worker.min.mjs'),'public/pdf.worker.min.mjs')\"",
-    "schema": "node --experimental-strip-types scripts/export-schema.mts"
+    "schema": "node --experimental-strip-types scripts/export-schema.mts",
+    "demo": "node demo/build.mjs"
   },
   "engines": {
     "node": ">=20"
@@ -31,6 +32,8 @@
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
+    "buffer": "^6.0.3",
+    "esbuild": "^0.28.2",
     "postcss": "^8.5.34",
     "tailwindcss": "^4.3.5",
     "typescript": "^5.9.3",
