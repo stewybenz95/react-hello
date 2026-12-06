@@ -1,0 +1,5 @@
+{
+  "crons": [
+    { "path": "/api/cron/abandoned-drafts", "schedule": "17 9 * * *" }
+  ]
+}
